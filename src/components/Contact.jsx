@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 export default function Contact() {
   return (
@@ -12,7 +12,7 @@ export default function Contact() {
         <div className="contact-info">
           <h3>Contact Information</h3>
           <p>Feel free to reach out for collaborations, entry-level roles, or just a friendly chat!</p>
-          
+
           <div className="info-item">
             <div className="icon">
               <i className="fas fa-map-marker-alt"></i>
@@ -30,8 +30,8 @@ export default function Contact() {
             <div>
               <h4>Phone</h4>
               <p>
-                <a href="tel:+919618488217" style={{ color: 'inherit' }}>
-                  +91 9618488217
+                <a href="tel:1234567890" style={{ color: 'inherit' }}>
+                  +91 1234567890
                 </a>
               </p>
             </div>
