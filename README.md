@@ -1,6 +1,6 @@
-# 🎓 Matireddy Mohan Surendra | Developer Portfolio
+# 🎓 Sathwik Chandraraju | Developer Portfolio
 
-A stunning, professional developer portfolio website built using **Vite + React + Vanilla CSS**, designed to be an exact visual and structural replica of `portfoliogc-27.netlify.app` and populated with **Matireddy Mohan Surendra's** academic, career, and technical details.
+A stunning, professional developer portfolio website built using **Vite + React + Vanilla CSS**, designed to be an exact visual and structural replica of `portfoliogc-27.netlify.app` and populated with **Sathwik Chandraraju's** academic, career, and technical details.
 
 This portfolio is ultra-fast, responsive, has zero heavy asset loading overheads, and features a state-of-the-art Emerald Green (`#10b981`) glassmorphism aesthetic.
 
