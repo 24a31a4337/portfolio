@@ -28,7 +28,9 @@ export default function Contact() {
               <i className="fas fa-phone"></i>
             </div>
             <div>
-              <h4>Phone</h4>
+              <h4>
+
+              </h4>
               <p>
                 <a href="tel:1234567890" style={{ color: 'inherit' }}>
                   +91 1234567890
@@ -44,8 +46,8 @@ export default function Contact() {
             <div>
               <h4>Email</h4>
               <p>
-                <a href="mailto:matireddymogan@gmail.com" style={{ color: 'inherit' }}>
-                  matireddymogan@gmail.com
+                <a href="mailto:satwikmani7@gmail.com" style={{ color: 'inherit' }}>
+                  satwikmani7@gmail.com
                 </a>
               </p>
             </div>

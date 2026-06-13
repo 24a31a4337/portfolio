@@ -8,19 +8,19 @@ export default function Projects() {
         <p>What I've Built</p>
       </div>
       <div className="projects-grid">
-        {/* Project 1: Flight Ticket Booking System */}
+
         <div className="project-card">
           <div className="project-img-wrapper">
             <img
-              src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
-              alt="Flight Booking System"
+              src="https://www.itnonline.com/sites/default/files/styles/content_large/public/GettyImages-1028803756_0.jpg?itok=com6YQV5"
+              alt="Air Writing"
             />
           </div>
-          <div className="project-info">
-            <h3>Flight Ticket Booking System</h3>
+          <div className="project-info">q
+            <h3>Air Writing</h3>
             <p>
               Developed a secure and responsive web-based application designed to facilitate seamless
-              flight searches, tickets booking reservation, and passenger detail management.
+              untouched writings to maintain distancing and for health purposes
             </p>
             <div className="project-tech">
               <span>Java</span>
@@ -29,7 +29,7 @@ export default function Projects() {
               <span>JavaScript</span>
             </div>
             <a
-              href="https://github.com/MohanSurendra/Flight-Ticket-Booking"
+              href="https://github.com/24a31a4337/air-writer"
               target="_blank"
               rel="noreferrer"
               className="project-link"
@@ -58,8 +58,8 @@ export default function Projects() {
               <span>AI Concepts</span>
               <span>Web Technologies</span>
             </div>
-            <a href="#" className="project-link">
-              View Details <i className="fas fa-arrow-right"></i>
+            <a href="https://github.com/24a31a4337/aitraffic" className="project-link">
+              View on GitHub <i className="fas fa-arrow-right"></i>
             </a>
           </div>
         </div>

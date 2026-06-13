@@ -30,12 +30,12 @@ export default function About() {
               <li>
                 <span className="edu-year">2024 - 2028</span>
                 <strong>B.Tech in Artificial Intelligence</strong>
-                <span>Pragati Engineering College, Surampalem (CGPA: 8.9)</span>
+                <span>Pragati Engineering College, Surampalem (CGPA: 8.2)</span>
               </li>
               <li>
                 <span className="edu-year">2022 - 2024</span>
                 <strong>Intermediate (MPC)</strong>
-                <span>Pragati Junior College, Prathipadu (95%)</span>
+                <span>Akhil jr college , kakinada (87.3%)</span>
               </li>
             </ul>
           </div>
@@ -53,7 +53,7 @@ export default function About() {
                 <span className="skill-tag">C</span>
               </div>
             </div>
-            
+
             <div className="skill-category">
               <h5>Web Development</h5>
               <div className="skill-tags">
@@ -76,7 +76,6 @@ export default function About() {
             <div className="skill-category">
               <h5>Tools & Other</h5>
               <div className="skill-tags">
-                <span className="skill-tag">MS Office</span>
                 <span className="skill-tag">Communication Skills</span>
                 <span className="skill-tag">Leadership Qualities</span>
                 <span className="skill-tag">Problem Solving</span>
@@ -89,19 +88,15 @@ export default function About() {
             <ul>
               <li>
                 <i className="fas fa-certificate"></i>
-                <span>AI Skills Passport – EY & Microsoft</span>
+                <span>Edu skills - ethical hacking</span>
               </li>
               <li>
                 <i className="fas fa-certificate"></i>
-                <span>Enterprise Design Thinking Practitioner – IBM</span>
+                <span>Edu skills - google computing</span>
               </li>
               <li>
                 <i className="fas fa-certificate"></i>
                 <span>NPTEL Programming in Java</span>
-              </li>
-              <li>
-                <i className="fas fa-certificate"></i>
-                <span>Simplilearn GenAI</span>
               </li>
               <li>
                 <i className="fas fa-certificate"></i>
